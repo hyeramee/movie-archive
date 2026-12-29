@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+package-lock.json
+
+# Keep existing project documentation in its original layout.
+/AGENTS.md
+/README.md
+/docs/PROJECT_SPEC.md

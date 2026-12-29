@@ -1,0 +1,5 @@
+@import 'tailwindcss' source('../');
+
+@theme {
+  --container-wide: 1600px;
+}
