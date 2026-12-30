@@ -1,6 +1,8 @@
 @theme static {
   --font-sans: 'Pretendard Variable', system-ui, sans-serif;
 
+  --color-muted: #e4e4e4;
+  --color-focus: #375fff;
   --color-divider: #dddddd;
   --color-page: #ffffff;
   --color-primary: #1f1f1f;
@@ -28,6 +30,7 @@
   --spacing-gutter-desktop: 48px;
   --spacing-filter: 40px;
   --spacing-cta: 52px;
+  --radius-badge: 2px;
   --radius-control: 4px;
   --container-wide: 1600px;
 }

@@ -9,6 +9,12 @@
 }
 
 @layer components {
+  .action-control {
+    @apply inline-flex cursor-pointer items-center justify-center;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus;
+    @apply enabled:active:opacity-75 disabled:cursor-default disabled:opacity-50;
+  }
+
   .page-width {
     @apply mx-auto max-w-wide;
     --gutter: 16px;
