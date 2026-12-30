@@ -1,0 +1,33 @@
+@theme static {
+  --font-sans: 'Pretendard Variable', system-ui, sans-serif;
+
+  --color-divider: #dddddd;
+  --color-page: #ffffff;
+  --color-primary: #1f1f1f;
+  --color-secondary: #6a6a6a;
+  --color-action: #1f1f1f;
+  --color-on-action: #ffffff;
+  --color-selected: #1f1f1f;
+  --color-scrim: rgb(0 0 0 / 50%);
+
+  --text-brand: 1.375rem;
+  --text-brand--line-height: 1.36;
+  --text-brand--font-weight: 700;
+  --text-brand--letter-spacing: -0.025em;
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.36;
+  --text-heading--font-weight: 700;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.4;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.36;
+
+  --spacing-nav: 60px;
+  --spacing-section: 56px;
+  --spacing-section-inner: 16px;
+  --spacing-gutter-desktop: 48px;
+  --spacing-filter: 40px;
+  --spacing-cta: 52px;
+  --radius-control: 4px;
+  --container-wide: 1600px;
+}
