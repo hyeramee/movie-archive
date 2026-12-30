@@ -1,6 +1,8 @@
 @theme static {
   --font-sans: 'Pretendard Variable', system-ui, sans-serif;
 
+  --color-media: #efefef;
+  --color-favorite: #ff4800;
   --color-muted: #e4e4e4;
   --color-focus: #375fff;
   --color-divider: #dddddd;

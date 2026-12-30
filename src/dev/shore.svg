@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#7caaae"/><stop offset="1" stop-color="#fae9c6"/>
+    </linearGradient>
+    <pattern id="waves" width="6" height="9" patternUnits="userSpaceOnUse">
+      <path stroke="#275263" stroke-width="6" d="M0 0h6"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v720H0z"/>
+  <circle fill="#fa693c" cx="240" cy="392" r="142"/>
+  <path fill="#193246" d="M0 340l75 16 47 43 176 33H0zM480 321l-67 34-38 41-149 36h254z"/>
+  <path fill="url(#waves)" d="M0 426h480v294H0z"/>
+  <text x="240" y="165" text-anchor="middle" font-size="60" letter-spacing="10" fill="#123147" font-family="serif">물의 저편</text>
+</svg>

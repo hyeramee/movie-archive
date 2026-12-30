@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+  <rect width="480" height="720" fill="#201e36"/>
+  <circle cx="163" cy="324" r="200" fill="#9586b9"/>
+  <circle cx="121" cy="289" r="190" fill="#201e36"/>
+  <g transform="rotate(-36 230 340)" fill="none" stroke="#ecbf97" stroke-width="2">
+    <ellipse cx="230" cy="340" rx="322" ry="68"/>
+    <ellipse cx="230" cy="340" rx="298" ry="102"/>
+    <circle cx="230" cy="238" r="19" fill="#ecbf97"/>
+  </g>
+  <text x="240" y="638" text-anchor="middle" font-size="50" letter-spacing="8" fill="#ecbf97" font-family="serif">밤의 궤도</text>
+</svg>
