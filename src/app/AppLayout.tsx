@@ -1,4 +1,5 @@
 import { Link, NavLink, Outlet } from 'react-router';
+import IconButton from '../components/IconButton';
 
 function MainNavigation() {
   return (
@@ -25,60 +26,24 @@ function MainNavigation() {
 
 function HeaderActions() {
   return (
-    <div className="flex gap-2 text-secondary">
-      <button
-        type="button"
-        className="grid size-9 place-items-center"
-        disabled
-        aria-label="전역 검색 준비 중"
-      >
-        <svg
-          aria-hidden="true"
-          className="size-5"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-        >
+    <div className="flex gap-2 text-primary">
+      <IconButton disabled aria-label="전역 검색 준비 중">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <circle cx="10.5" cy="10.5" r="7.5" />
           <path d="m16 16 5 5" />
         </svg>
-      </button>
-      <button
-        type="button"
-        className="grid size-9 place-items-center"
-        disabled
-        aria-label="알림 준비 중"
-      >
-        <svg
-          aria-hidden="true"
-          className="size-5"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-        >
+      </IconButton>
+      <IconButton disabled aria-label="알림 준비 중">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M5 10a7 7 0 0 1 14 0v4l2 3H3l2-3zM10 20a2 2 0 0 0 4 0" />
         </svg>
-      </button>
-      <button
-        type="button"
-        className="grid size-9 place-items-center"
-        disabled
-        aria-label="계정 설정 준비 중"
-      >
-        <svg
-          aria-hidden="true"
-          className="size-5"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-        >
+      </IconButton>
+      <IconButton disabled aria-label="계정 설정 준비 중">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <circle cx="12" cy="8" r="4" />
           <path d="M4 21a8 7 0 0 1 16 0" />
         </svg>
-      </button>
+      </IconButton>
     </div>
   );
 }
