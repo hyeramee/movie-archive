@@ -1,5 +1,25 @@
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 @import 'tailwindcss' source('../');
+@import './tokens.css';
 
-@theme {
-  --container-wide: 1600px;
+@layer base {
+  body {
+    @apply bg-page text-primary font-sans text-body;
+  }
+}
+
+@layer components {
+  .page-width {
+    @apply mx-auto max-w-wide;
+    --gutter: 16px;
+    width: calc(100% - 2 * var(--gutter));
+
+    @variant md {
+      --gutter: 24px;
+    }
+
+    @variant lg {
+      --gutter: var(--spacing-gutter-desktop);
+    }
+  }
 }
